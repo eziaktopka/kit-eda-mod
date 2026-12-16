@@ -1,0 +1,10 @@
+name: KitEdycja
+version: '1.0'
+main: pl.velormc.kit.KitPlugin
+api-version: '1.21'
+commands:
+  kit:
+    usage: /kit [edycja|ustaw]
+permissions:
+  kit.ustaw:
+    default: op
